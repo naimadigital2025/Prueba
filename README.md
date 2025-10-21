@@ -1,3 +1,3 @@
-#Proyecto nuevo
-#autor naima olivares
-#descripción: nuevo
+Proyecto: nuevo
+autor: naima olivares
+descripción: 
